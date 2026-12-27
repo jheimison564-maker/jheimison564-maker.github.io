@@ -1,10 +1,8 @@
-[
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "COLE_AQUI_O_NOME_DO_PACOTE",
-      "sha256_cert_fingerprints": ["COLE_AQUI_A_IMPRESSAO_SHA256"]
-    }
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "br.com.jheimison.meunegociofiado",
+    "sha256_cert_fingerprints": ["29:BE:77:C1:9A:30:2A:01:02:45:BC:AE:A3:FE:2F:20:A4:A1:B0:7A:AF:75:83:0C:39:1A:FA:5F:B4:26:13:E1"]
   }
-]
+}]
